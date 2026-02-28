@@ -105,9 +105,6 @@ export default function Landing() {
                         <Link to="/qualify" className="glow-btn flex items-center justify-center gap-2 rounded-xl px-8 py-3.5 bg-primary text-white text-base font-bold tracking-wide">
                             <span className="material-symbols-outlined text-lg">arrow_forward</span> Get My Free Strategy Plan
                         </Link>
-                        <a href="https://boxofficespace.in" target="_blank" rel="noreferrer" className="flex items-center justify-center rounded-xl px-8 py-3.5 bg-white/10 hover:bg-white/20 border border-white/25 backdrop-blur-sm text-white text-base font-medium transition-all">
-                            View Our Portfolio
-                        </a>
                     </div>
                     <div className="anim-fade-up anim-delay-4 flex flex-wrap justify-center gap-6 mt-8 text-slate-300 text-sm">
                         {[['workspaces', '100+ Workstations Delivered'], ['design_services', '16,000+ Interior Projects'], ['schedule', 'Offices Ready in 45 Days']].map(([icon, text]) => (
@@ -368,7 +365,7 @@ export default function Landing() {
                                 <Link to="/qualify" className="glow-btn flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-primary text-white text-base font-bold">
                                     <span className="material-symbols-outlined">calendar_month</span> Get Free Strategy Plan
                                 </Link>
-                                <a href="https://wa.me/919820012345" target="_blank" rel="noreferrer" className="wa-btn flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl text-white text-base font-bold">
+                                <a href="https://wa.me/919226557574" target="_blank" rel="noreferrer" className="wa-btn flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl text-white text-base font-bold">
                                     <WaIcon /> Chat on WhatsApp
                                 </a>
                             </div>

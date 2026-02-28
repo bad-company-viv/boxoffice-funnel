@@ -130,7 +130,7 @@
     `Hi Boxoffice Space! I just filled out your workspace enquiry form.\n\n` +
     `Name: ${name}\nCompany: ${company}\nPhone: ${phone}\nTeam: ${team}\nInterested in: ${services}\n\nLooking forward to connecting!`
   );
-  waBtn.href = `https://wa.me/919820012345?text=${msg}`;
+  waBtn.href = `https://wa.me/919226557574?text=${msg}`;
 })();
 
 

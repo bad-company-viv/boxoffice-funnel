@@ -17,7 +17,7 @@ const FAQ = [
 
 export default function ThankYou() {
     const [lead, setLead] = useState({})
-    const [waLink, setWaLink] = useState('https://wa.me/919820012345')
+    const [waLink, setWaLink] = useState('https://wa.me/919226557574')
     const [openFaq, setOpenFaq] = useState(null)
 
     useEffect(() => {
@@ -28,7 +28,7 @@ export default function ThankYou() {
             `Name: ${data.name || 'N/A'}\nCompany: ${data.company || 'N/A'}\nPhone: ${data.phone || 'N/A'}\n` +
             `Team: ${data.teamSize || 'N/A'}\nInterested in: ${(data.services || []).join(', ') || 'Not specified'}\n\nLooking forward to connecting!`
         )
-        setWaLink(`https://wa.me/919820012345?text=${msg}`)
+        setWaLink(`https://wa.me/919226557574?text=${msg}`)
     }, [])
 
     return (
