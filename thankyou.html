@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You! — Boxoffice Space</title>
+    <meta name="description"
+        content="Your workspace enquiry has been received. Our team will contact you within 24 hours." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#144bb8",
+                        "background-dark": "#0B0F19",
+                        "surface-dark": "#161d2d",
+                        "accent-gold": "#C5A96F",
+                    },
+                    fontFamily: { "display": ["Inter", "sans-serif"] },
+                    backgroundImage: {
+                        'grid-sm': "linear-gradient(to right, #1e293b 1px, transparent 1px), linear-gradient(to bottom, #1e293b 1px, transparent 1px)",
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark bg-background-dark text-slate-100 font-display min-h-screen flex flex-col overflow-x-hidden">
+
+    <!-- =========== NAVBAR (minimal) =========== -->
+    <header class="w-full border-b border-[#1f2d48] bg-[#0d1117]/90 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="logo.png" alt="Boxoffice Space" class="h-9 w-auto" />
+            </a>
+            <a href="index.html"
+                class="text-sm text-slate-400 hover:text-white flex items-center gap-1 transition-colors">
+                <span class="material-symbols-outlined text-base">arrow_back</span> Back to Home
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-grow relative overflow-hidden">
+        <!-- BG decoration -->
+        <div class="absolute inset-0 bg-grid-sm [background-size:40px_40px] opacity-[0.04] pointer-events-none"></div>
+        <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-primary/15 rounded-full blur-[120px] pointer-events-none">
+        </div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-accent-gold/8 rounded-full blur-[100px] pointer-events-none">
+        </div>
+
+        <div class="relative z-10 max-w-3xl mx-auto px-6 py-20 flex flex-col items-center text-center">
+
+            <!-- ===== Success Icon ===== -->
+            <div
+                class="check-circle mb-8 size-24 rounded-full bg-green-500/15 border-2 border-green-400/30 flex items-center justify-center">
+                <svg class="check-svg w-12 h-12 text-green-400" viewBox="0 0 50 50" fill="none">
+                    <path d="M12 25 L22 35 L38 16" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100" />
+                </svg>
+            </div>
+
+            <!-- ===== Heading ===== -->
+            <div
+                class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent-gold/10 border border-accent-gold/20 mb-5">
+                <span class="size-2 rounded-full bg-accent-gold animate-pulse"></span>
+                <span class="text-xs font-semibold text-accent-gold uppercase tracking-widest">Enquiry Received</span>
+            </div>
+
+            <h1 class="text-4xl md:text-5xl font-black text-white leading-tight mb-4">
+                We've Got It, <span id="ty-name" class="gold-text">there</span>! 🎉
+            </h1>
+            <p class="text-slate-400 text-lg leading-relaxed max-w-xl">
+                Your workspace strategy plan request has been received. Our team will get in touch with you <strong
+                    class="text-white font-semibold">within 24 hours</strong> with a fully customized plan.
+            </p>
+
+            <!-- ===== What Happens Next ===== -->
+            <div class="mt-12 w-full bg-surface-dark border border-[#243047] rounded-2xl p-7 md:p-10 text-left">
+                <h2 class="text-xl font-bold text-white mb-8 text-center">What Happens Next?</h2>
+                <div class="space-y-6">
+                    <!-- Step 1 -->
+                    <div class="flex items-start gap-5">
+                        <div
+                            class="flex-shrink-0 size-11 rounded-full bg-primary flex items-center justify-center text-white font-bold shadow-lg shadow-primary/30">
+                            1</div>
+                        <div class="pt-1">
+                            <h3 class="font-bold text-white mb-1">Our Team Reviews Your Requirements</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">We analyze your team size, preferred
+                                location, and service needs to identify the perfect options for you.</p>
+                        </div>
+                    </div>
+                    <!-- Connector -->
+                    <div class="ml-5 h-6 border-l-2 border-dashed border-[#243047]"></div>
+                    <!-- Step 2 -->
+                    <div class="flex items-start gap-5">
+                        <div
+                            class="flex-shrink-0 size-11 rounded-full bg-[#243047] flex items-center justify-center text-white font-bold">
+                            2</div>
+                        <div class="pt-1">
+                            <h3 class="font-bold text-white mb-1">You'll Receive a Call Within 24 Hours</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">A Boxoffice Space workspace expert will
+                                call you to understand your needs in detail and present tailored options.</p>
+                        </div>
+                    </div>
+                    <!-- Connector -->
+                    <div class="ml-5 h-6 border-l-2 border-dashed border-[#243047]"></div>
+                    <!-- Step 3 -->
+                    <div class="flex items-start gap-5">
+                        <div
+                            class="flex-shrink-0 size-11 rounded-full bg-[#243047] flex items-center justify-center text-white font-bold">
+                            3</div>
+                        <div class="pt-1">
+                            <h3 class="font-bold text-white mb-1">Book Your Free Site Visit</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Tour your shortlisted workspaces in person
+                                — completely free and with zero obligation to commit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== CTAs ===== -->
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 w-full justify-center">
+                <!-- WhatsApp -->
+                <a id="wa-btn" href="https://wa.me/919820012345" target="_blank"
+                    class="wa-btn flex items-center justify-center gap-3 px-8 py-4 rounded-xl text-white text-base font-bold">
+                    <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                    </svg>
+                    Connect on WhatsApp
+                </a>
+                <!-- Portfolio -->
+                <a href="https://boxofficespace.in" target="_blank"
+                    class="flex items-center justify-center gap-2 px-8 py-4 rounded-xl border border-[#243047] hover:border-slate-500 text-white text-base font-semibold transition-all hover:bg-white/5">
+                    <span class="material-symbols-outlined text-lg">open_in_new</span> Explore Our Portfolio
+                </a>
+            </div>
+
+            <!-- ===== Mini FAQ ===== -->
+            <div class="mt-14 w-full text-left">
+                <h3 class="text-sm font-bold text-slate-400 uppercase tracking-widest text-center mb-6">Commonly Asked
+                </h3>
+                <div class="space-y-4">
+                    <details
+                        class="group border border-[#243047] rounded-xl p-5 cursor-pointer hover:border-[#344465] transition-all">
+                        <summary class="flex items-center justify-between text-sm font-semibold text-white list-none">
+                            Is the consultation really free?
+                            <span
+                                class="material-symbols-outlined text-slate-400 group-open:rotate-180 transition-transform">expand_more</span>
+                        </summary>
+                        <p class="mt-3 text-slate-400 text-sm leading-relaxed">Yes, completely. There is absolutely no
+                            charge for the initial strategy call or site visit. We only earn when you move in.</p>
+                    </details>
+                    <details
+                        class="group border border-[#243047] rounded-xl p-5 cursor-pointer hover:border-[#344465] transition-all">
+                        <summary class="flex items-center justify-between text-sm font-semibold text-white list-none">
+                            How fast can we get office space ready?
+                            <span
+                                class="material-symbols-outlined text-slate-400 group-open:rotate-180 transition-transform">expand_more</span>
+                        </summary>
+                        <p class="mt-3 text-slate-400 text-sm leading-relaxed">For managed offices and coworking, you
+                            can move in within days. For custom design &amp; build, we deliver premium interiors in 45
+                            days.</p>
+                    </details>
+                    <details
+                        class="group border border-[#243047] rounded-xl p-5 cursor-pointer hover:border-[#344465] transition-all">
+                        <summary class="flex items-center justify-between text-sm font-semibold text-white list-none">
+                            What areas in Pune do you cover?
+                            <span
+                                class="material-symbols-outlined text-slate-400 group-open:rotate-180 transition-transform">expand_more</span>
+                        </summary>
+                        <p class="mt-3 text-slate-400 text-sm leading-relaxed">We have exclusive inventory in Baner,
+                            Hinjewadi, Viman Nagar, Kharadi, Aundh, Wakad, and several other prime Pune business hubs.
+                        </p>
+                    </details>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- =========== FOOTER MINIMAL =========== -->
+    <footer class="py-6 border-t border-[#1a2232] text-center text-xs text-slate-600 bg-[#05080f]">
+        <p>© 2025 Boxoffice Space · <a href="index.html" class="hover:text-slate-400 transition-colors">Back to Home</a>
+            · <a href="#" class="hover:text-slate-400 transition-colors">Privacy Policy</a></p>
+    </footer>
+
+    <script src="funnel.js"></script>
+</body>
+
+</html>

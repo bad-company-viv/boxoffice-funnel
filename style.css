@@ -1,0 +1,173 @@
+/* ===== Boxoffice Space Funnel — Shared Styles ===== */
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #111621; }
+::-webkit-scrollbar-thumb { background: #243047; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #344465; }
+
+/* Glow CTA button */
+.glow-btn {
+  box-shadow: 0 0 18px rgba(20, 75, 184, 0.5);
+  transition: all 0.3s ease;
+}
+.glow-btn:hover {
+  box-shadow: 0 0 30px rgba(20, 75, 184, 0.75);
+  transform: translateY(-2px);
+}
+
+/* Hover card lift */
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+
+/* Fade-in animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes slideRight {
+  from { transform: translateX(-20px); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+@keyframes checkDraw {
+  from { stroke-dashoffset: 100; }
+  to   { stroke-dashoffset: 0; }
+}
+@keyframes popIn {
+  0%   { transform: scale(0); }
+  70%  { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.anim-fade-up   { animation: fadeInUp 0.6s ease both; }
+.anim-fade      { animation: fadeIn 0.5s ease both; }
+.anim-scale     { animation: scaleIn 0.5s ease both; }
+
+.anim-delay-1 { animation-delay: 0.1s; }
+.anim-delay-2 { animation-delay: 0.2s; }
+.anim-delay-3 { animation-delay: 0.3s; }
+.anim-delay-4 { animation-delay: 0.4s; }
+.anim-delay-5 { animation-delay: 0.5s; }
+
+/* Step form transition */
+.step-slide-in {
+  animation: fadeInUp 0.45s ease both;
+}
+
+/* Gold gradient text */
+.gold-text {
+  background: linear-gradient(135deg, #C5A96F 0%, #e8c97d 50%, #C5A96F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Mobile nav */
+.mobile-menu { display: none; }
+.mobile-menu.open { display: flex; }
+
+/* Before/After slider */
+.ba-slider { position: relative; overflow: hidden; user-select: none; }
+.ba-after {
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  overflow: hidden;
+  border-right: 2px solid white;
+}
+.ba-handle {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 36px; height: 36px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: ew-resize;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+  z-index: 10;
+}
+
+/* Hero overlay gradient */
+.hero-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(11, 15, 25, 0.82) 0%,
+    rgba(17, 22, 33, 0.65) 100%
+  );
+}
+
+/* Stats counter number */
+.stat-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Checklist tick */
+.tick-icon {
+  flex-shrink: 0;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: rgba(197, 169, 111, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #C5A96F;
+  font-size: 14px;
+}
+
+/* WhatsApp button */
+.wa-btn {
+  background: #25D366;
+  transition: all 0.3s ease;
+}
+.wa-btn:hover {
+  background: #1da851;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+}
+
+/* Progress bar animated fill */
+.progress-fill {
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Radio / checkbox card selected state */
+.option-card input:checked ~ .card-inner {
+  border-color: #144bb8;
+  background: rgba(20, 75, 184, 0.08);
+}
+
+/* Thank you check circle */
+.check-circle {
+  animation: popIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.check-svg path {
+  stroke-dasharray: 100;
+  animation: checkDraw 0.8s ease 0.4s both;
+}
+
+/* Testimonial card hover accent */
+.testimonial-card:hover { border-color: #C5A96F; }
+
+/* Connecting timeline line (desktop) */
+.timeline-line {
+  position: absolute;
+  top: 28px; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #243047, #243047, transparent);
+  z-index: 0;
+}
