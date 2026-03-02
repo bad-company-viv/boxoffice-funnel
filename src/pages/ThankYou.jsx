@@ -57,18 +57,18 @@ export default function ThankYou() {
                         We&apos;ve Got It, <span className="gold-text">{lead.name || 'there'}</span>! 🎉
                     </h1>
                     <p className="text-slate-400 text-lg leading-relaxed max-w-xl">
-                        Your workspace strategy plan request has been received. Our team will get in touch with you{' '}
-                        <strong className="text-white font-semibold">within 24 hours</strong> with a fully customized plan.
+                        Your workspace should mean something, and we are ready to build it. Our team will get in touch with you{' '}
+                        <strong className="text-white font-semibold">within 24 hours</strong> with a plan that contributes strictly to your business growth.
                     </p>
 
                     {/* ── What happens next ── */}
                     <div className="mt-12 w-full bg-[#1a2232] border border-[#243047] rounded-2xl p-7 md:p-10 text-left">
-                        <h2 className="text-xl font-bold text-white mb-8 text-center">What Happens Next?</h2>
+                        <h2 className="text-xl font-bold text-white mb-8 text-center">The Journey to Your Blockbuster Office Begins</h2>
                         <div className="space-y-6">
                             {[
-                                { n: 1, active: true, title: 'Our Team Reviews Your Requirements', desc: 'We analyze your team size, preferred location, and service needs to identify the perfect options for you.' },
-                                { n: 2, active: false, title: "You'll Receive a Call Within 24 Hours", desc: 'A Boxoffice Space workspace expert will call you to understand your needs and present tailored options.' },
-                                { n: 3, active: false, title: 'Book Your Free Site Visit', desc: 'Tour your shortlisted workspaces in person — completely free and with zero obligation to commit.' },
+                                { n: 1, active: true, title: 'We Analyze Your Growth Potential', desc: 'We dive into your team\'s needs, culture, and ambitions to identify the perfect launching pad for your next phase.' },
+                                { n: 2, active: false, title: "Your Custom Strategy Session", desc: 'A Boxoffice Space growth expert will connect with you to align on vision and present tailored workspace concepts.' },
+                                { n: 3, active: false, title: 'Step Into Your Future', desc: 'Walk through exclusive spaces that have the potential to become your next headquarters. Zero friction, zero obligation.' },
                             ].map(({ n, active, title, desc }, i) => (
                                 <div key={n}>
                                     <div className="flex items-start gap-5">

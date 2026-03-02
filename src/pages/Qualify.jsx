@@ -73,20 +73,20 @@ export default function Qualify() {
                             <div className="lg:col-span-5 flex flex-col gap-7 pt-2">
                                 <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 border border-primary/20 w-fit">
                                     <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                                    <span className="text-xs font-semibold text-primary tracking-wide uppercase">Pune's Premier Workspace Partner</span>
+                                    <span className="text-xs font-semibold text-primary tracking-wide uppercase">Pune's Workspace Partner</span>
                                 </div>
                                 <h1 className="text-3xl md:text-4xl font-bold leading-tight text-white">
-                                    Find Your Perfect<br />
-                                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Workspace Strategy</span>
+                                    Let's Craft Your<br />
+                                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Blockbuster Office</span>
                                 </h1>
-                                <p className="text-slate-400 text-base leading-relaxed">Answer 4 quick questions and our team will create a custom office strategy plan — completely free, zero obligation.</p>
+                                <p className="text-slate-400 text-base leading-relaxed">Answer 4 quick questions. Let's design a workspace that means something, and actively contributes to the growth of your business.</p>
 
                                 {/* Trust cards */}
                                 <div className="space-y-4">
                                     {[
-                                        { icon: 'visibility', title: 'Transparent Process', sub: 'Clear pricing, zero hidden fees, full visibility from tour to move-in.' },
-                                        { icon: 'verified_user', title: 'End-to-End Management', sub: 'From consultation & design to leasing and facility management.' },
-                                        { icon: 'location_city', title: 'Prime Pune Locations', sub: 'Exclusive inventory in Baner, Hinjewadi, Viman Nagar & more.' },
+                                        { icon: 'bolt', title: 'Spaces With Purpose', sub: 'Offices designed to energize your team and spark true collaboration.' },
+                                        { icon: 'trending_up', title: 'Built For Growth', sub: 'Scalable, high-performance environments that adapt as your business expands.' },
+                                        { icon: 'focus_mode', title: 'Zero Distractions', sub: 'We manage the entire build-out and facility, so you can focus on building your empire.' },
                                     ].map(({ icon, title, sub }) => (
                                         <div key={title} className="flex items-start gap-4 p-4 rounded-xl bg-[#1a2232] border border-[#243047]">
                                             <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">

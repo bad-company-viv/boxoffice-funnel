@@ -92,14 +92,14 @@ export default function Landing() {
                 <div className="relative z-10 max-w-4xl mx-auto px-6 text-center flex flex-col items-center gap-6">
                     <div className="anim-fade inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm">
                         <span className="size-2 rounded-full bg-accent-gold animate-pulse" />
-                        <span className="text-xs font-semibold text-white uppercase tracking-widest">Pune's Premier Workspace Partner</span>
+                        <span className="text-xs font-semibold text-white uppercase tracking-widest">Pune's Workspace Partner</span>
                     </div>
-                    <h1 className="anim-fade-up anim-delay-1 text-white text-4xl sm:text-5xl md:text-6xl font-black leading-tight tracking-tight">
-                        Plan, Design &amp; Launch Your<br />
-                        <span className="gold-text">Next Office</span> — The Smart Way.
+                    <h1 className="anim-fade-up anim-delay-1 flex flex-col items-center gap-1 sm:gap-2">
+                        <span className="text-white text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight">The BoxOffice</span>
+                        <span className="gold-text text-4xl sm:text-6xl md:text-7xl font-black leading-none tracking-tight">Blockbuster Offices</span>
                     </h1>
-                    <p className="anim-fade-up anim-delay-2 text-slate-200 text-lg md:text-xl max-w-2xl leading-relaxed">
-                        Your all-in-one partner for managed offices, coworking spaces, commercial leasing &amp; premium interior design across Pune.
+                    <p className="anim-fade-up anim-delay-2 text-slate-200 text-lg md:text-xl max-w-2xl leading-relaxed text-balance mx-auto">
+                        Because offices should mean something and contribute to the growth of your business.
                     </p>
                     <div className="anim-fade-up anim-delay-3 flex flex-col sm:flex-row gap-4 mt-4">
                         <Link to="/qualify" className="glow-btn flex items-center justify-center gap-2 rounded-xl px-8 py-3.5 bg-primary text-white text-base font-bold tracking-wide">
@@ -124,8 +124,8 @@ export default function Landing() {
             <section className="py-20 px-6 bg-[#1a2232] border-b border-[#243047]">
                 <div className="max-w-5xl mx-auto text-center mb-14">
                     <span className="text-primary text-sm font-bold uppercase tracking-widest">The Challenge</span>
-                    <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white leading-tight">Finding the Right Office Is More<br className="hidden md:block" /> Complex Than It Looks</h2>
-                    <p className="mt-4 text-slate-400 text-lg max-w-2xl mx-auto">Without a strategic partner, businesses face delays, budget overruns &amp; operational chaos.</p>
+                    <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white leading-tight">A Mediocre Office Quietly<br className="hidden md:block" /> Kills Your Growth</h2>
+                    <p className="mt-4 text-slate-400 text-lg max-w-2xl mx-auto">A workspace should energize your team, not drain them. The wrong space leads to hidden costs, low morale, and stunted momentum.</p>
                 </div>
                 <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
                     {[
@@ -148,15 +148,15 @@ export default function Landing() {
             <section id="solutions" className="py-24 px-6 bg-[#0B0F19]">
                 <div className="max-w-6xl mx-auto">
                     <div className="text-center mb-16">
-                        <span className="text-primary text-sm font-bold uppercase tracking-widest">What We Offer</span>
-                        <h2 className="mt-3 text-3xl md:text-5xl font-bold text-white leading-tight">Every Workspace Need,<br /> One Expert Partner</h2>
+                        <span className="text-primary text-sm font-bold uppercase tracking-widest">Our Philosophy</span>
+                        <h2 className="mt-3 text-3xl md:text-5xl font-bold text-white leading-tight">Spaces Designed to<br /> Propel You Forward</h2>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                         {[
-                            { icon: 'desk', title: 'Managed Offices', desc: 'Private, fully serviced offices designed for efficiency — move in ready.' },
-                            { icon: 'workspaces', title: 'Coworking Spaces', desc: 'Flexible desks and private cabins built for collaboration and growth.' },
-                            { icon: 'real_estate_agent', title: 'Commercial Leasing', desc: 'Scalable leasing solutions with expert negotiation for the best terms.' },
-                            { icon: 'architecture', title: 'Interior Design', desc: 'Custom office interiors that boost productivity — delivered in 45 days.' },
+                            { icon: 'desk', title: 'Managed Offices', desc: 'Private, fully serviced spaces crafted to eliminate friction and fuel deep work.' },
+                            { icon: 'workspaces', title: 'Coworking Spaces', desc: 'Vibrant, flexible environments where collaboration and culture actually thrive.' },
+                            { icon: 'real_estate_agent', title: 'Commercial Leasing', desc: 'Leases negotiated strategically so your finances stay focused on your business.' },
+                            { icon: 'architecture', title: 'Interior Design', desc: 'Custom environments that reflect your brand and boost team pride — in just 45 days.' },
                         ].map(({ icon, title, desc }) => (
                             <div key={title} className="hover-card group p-7 rounded-2xl bg-[#1a2232] border border-[#243047] hover:border-primary/50 flex flex-col gap-4 transition-all">
                                 <div className="size-14 rounded-xl bg-primary/15 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300">
@@ -176,8 +176,8 @@ export default function Landing() {
                 <div className="max-w-6xl mx-auto">
                     <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
                         <div>
-                            <span className="text-primary text-sm font-bold uppercase tracking-widest">Our Process</span>
-                            <h2 className="mt-3 text-3xl md:text-5xl font-bold text-white leading-tight">We Handle Everything —<br /> From Lease to Launch</h2>
+                            <span className="text-primary text-sm font-bold uppercase tracking-widest">Your Journey</span>
+                            <h2 className="mt-3 text-3xl md:text-5xl font-bold text-white leading-tight">From Square Feet to<br /> Business Impact</h2>
                         </div>
                         <Link to="/qualify" className="hidden md:flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all text-sm">
                             Start Your Project <span className="material-symbols-outlined">arrow_forward</span>
@@ -186,10 +186,10 @@ export default function Landing() {
                     <div className="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                         <div className="timeline-line hidden lg:block" />
                         {[
-                            { n: 1, icon: 'lightbulb', title: 'Strategy', desc: 'We analyze workforce needs, growth plans & culture to define the perfect workspace strategy.', active: true },
-                            { n: 2, icon: 'location_on', title: 'Selection', desc: 'Access off-market listings and negotiate flexible terms aligned with your financial goals.' },
-                            { n: 3, icon: 'architecture', title: 'Design', desc: 'Premium interior design delivered in 45 days, boosting productivity & reflecting your brand.' },
-                            { n: 4, icon: 'rocket_launch', title: 'Operations', desc: "Seamless move-in management & ongoing facility support so you focus on your business." },
+                            { n: 1, icon: 'lightbulb', title: 'Vision', desc: 'We dive deep into your culture, workforce needs, and growth ambitions to craft the perfect strategy.', active: true },
+                            { n: 2, icon: 'location_on', title: 'Discovery', desc: 'Access exclusive spaces and secure flexible terms that protect your runway.' },
+                            { n: 3, icon: 'architecture', title: 'Creation', desc: 'Watch your vision come to life. Beautiful, high-performance interiors delivered in 45 days.' },
+                            { n: 4, icon: 'rocket_launch', title: 'Momentum', desc: "Seamless facility management so your team can walk in and immediately start building the future." },
                         ].map(({ n, icon, title, desc, active }) => (
                             <div key={n} className="group hover-card relative bg-[#1a2232] p-6 pt-14 rounded-2xl border border-[#243047] hover:border-primary/50 transition-all duration-300">
                                 <div className={`absolute -top-5 left-6 size-12 rounded-full border-4 border-[#0d1117] flex items-center justify-center text-white font-bold text-lg shadow-lg z-10 transition-colors ${active ? 'bg-primary' : 'bg-[#243047] group-hover:bg-primary'}`}>{n}</div>
@@ -207,15 +207,15 @@ export default function Landing() {
             {/* ═══════════ WORKSPACE CALLOUT ═══════════ */}
             <section className="py-16 px-6 bg-[#0d1117] border-b border-[#243047]">
                 <div className="max-w-4xl mx-auto text-center">
-                    <span className="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-widest text-primary uppercase bg-primary/10 border border-primary/20 rounded-full">Pune's #1 Workspace Partner</span>
+                    <span className="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-widest text-primary uppercase bg-primary/10 border border-primary/20 rounded-full">Your Next Chapter</span>
                     <h2 className="text-3xl md:text-4xl font-bold text-white leading-snug mb-4">
-                        Looking for a <span className="gold-text">Premium Managed Office</span> or<br className="hidden md:block" /> Flexible Workspace in Pune?
+                        Ready for a Workspace That<br className="hidden md:block" /> <span className="gold-text">Actually Means Something?</span>
                     </h2>
                     <p className="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-                        Talk to Boxoffice Space and build a workplace that evolves with your business.
+                        Stop settling for uninspiring four walls. Build a workplace that actively pushes your business forward.
                     </p>
                     <Link to="/qualify" className="glow-btn inline-flex items-center gap-2 px-8 py-3.5 bg-primary text-white text-base font-bold rounded-xl">
-                        <span className="material-symbols-outlined">calendar_month</span> Talk to Us — It's Free
+                        <span className="material-symbols-outlined">calendar_month</span> Start Your Transformation
                     </Link>
                 </div>
             </section>
@@ -227,8 +227,8 @@ export default function Landing() {
                 <div className="max-w-5xl mx-auto relative">
                     <div className="text-center mb-14">
                         <span className="inline-block px-3 py-1 mb-4 text-xs font-semibold tracking-wider text-accent-gold uppercase bg-accent-gold/10 border border-accent-gold/20 rounded-full">Free · No Commitment</span>
-                        <h2 className="text-3xl md:text-5xl font-bold text-white leading-tight">Your Free Workspace <span className="text-primary">Strategy Plan</span> Includes</h2>
-                        <p className="mt-4 text-slate-400 text-lg max-w-2xl mx-auto">A comprehensive roadmap for your next office — without spending a rupee.</p>
+                        <h2 className="text-3xl md:text-5xl font-bold text-white leading-tight">Your Custom Workspace <span className="text-primary">Growth Plan</span> Includes</h2>
+                        <p className="mt-4 text-slate-400 text-lg max-w-2xl mx-auto">A strategic roadmap detailing how to upgrade your office while protecting your budget.</p>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                         {[
@@ -260,8 +260,8 @@ export default function Landing() {
                 <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
                     <div className="order-2 md:order-1">
                         <span className="text-primary text-sm font-bold uppercase tracking-widest">Transformation</span>
-                        <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white leading-tight">We Turn Empty Spaces Into<br />Inspiring Workplaces</h2>
-                        <p className="mt-4 text-slate-400 text-lg leading-relaxed">From raw shells to vibrant, productive environments — we reflect your brand and maximize every square foot.</p>
+                        <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white leading-tight">We Build Spaces That<br /> Spark Momentum</h2>
+                        <p className="mt-4 text-slate-400 text-lg leading-relaxed">From empty shells to vibrant catalysts for growth — we craft environments that inspire pride and elevate your brand.</p>
                         <ul className="mt-8 space-y-4">
                             {[
                                 ['Space Optimization', 'Maximize every square foot for utility and flow.'],
@@ -321,8 +321,8 @@ export default function Landing() {
                 <div className="max-w-6xl mx-auto relative">
                     <div className="text-center mb-14">
                         <span className="text-primary text-sm font-bold uppercase tracking-widest">Testimonials</span>
-                        <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white">What Our Clients Say</h2>
-                        <p className="mt-4 text-slate-400 max-w-xl mx-auto">Hear from businesses that transformed their workspace with Boxoffice Space.</p>
+                        <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white">What Our Partners Say</h2>
+                        <p className="mt-4 text-slate-400 max-w-xl mx-auto">Hear from leaders who turned their office into their biggest growth asset.</p>
                     </div>
                     <div className="grid md:grid-cols-3 gap-6">
                         {[
@@ -357,10 +357,10 @@ export default function Landing() {
                         <div className="relative z-10">
                             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent-gold/10 border border-accent-gold/20 mb-6">
                                 <span className="size-2 rounded-full bg-accent-gold animate-pulse" />
-                                <span className="text-xs font-semibold text-accent-gold uppercase tracking-widest">Limited Slots This Month</span>
+                                <span className="text-xs font-semibold text-accent-gold uppercase tracking-widest">Limited Availability</span>
                             </div>
-                            <h2 className="text-3xl md:text-4xl font-bold text-white mb-5">Ready to Upgrade Your Workspace?</h2>
-                            <p className="text-slate-400 text-lg mb-8 max-w-xl mx-auto">Get a custom strategy plan tailored to your team size, location &amp; budget — completely free.</p>
+                            <h2 className="text-3xl md:text-4xl font-bold text-white mb-5">Ready To Build A Space That Matters?</h2>
+                            <p className="text-slate-400 text-lg mb-8 max-w-xl mx-auto">Let's craft an environment that reflects your vision, inspires your people, and pushes your business forward.</p>
                             <div className="flex flex-col sm:flex-row justify-center gap-4">
                                 <Link to="/qualify" className="glow-btn flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-primary text-white text-base font-bold">
                                     <span className="material-symbols-outlined">calendar_month</span> Get Free Strategy Plan
