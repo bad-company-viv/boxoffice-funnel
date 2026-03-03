@@ -11,7 +11,7 @@ const WaIcon = () => (
 
 const FAQ = [
     { q: 'Is the consultation really free?', a: 'Yes, completely. There is absolutely no charge for the initial strategy call or site visit. We only earn when you move in.' },
-    { q: 'How fast can we get office space ready?', a: 'For managed offices and coworking, you can move in within days. For custom design & build, we deliver premium interiors in 45 days.' },
+    { q: 'How fast can we get office space ready?', a: 'For fully furnished offices, you can move in within days. For custom design & build, we deliver premium interiors in 45 days.' },
     { q: 'What areas in Pune do you cover?', a: 'We have exclusive inventory in Baner, Hinjewadi, Viman Nagar, Kharadi, Aundh, Wakad, and several other prime Pune business hubs.' },
 ]
 

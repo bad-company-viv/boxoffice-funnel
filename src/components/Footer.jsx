@@ -17,7 +17,7 @@ export default function Footer({ minimal = false }) {
     return (
         <footer className="bg-[#05080f] text-slate-400 py-14 border-t border-[#1a2232]">
             <div className="max-w-7xl mx-auto px-6">
-                <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-10">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
                     <div className="md:col-span-1">
                         <Link to="/"><img src="/logo.png" alt="Boxoffice Space" className="h-10 w-auto mb-5" /></Link>
                         <p className="text-sm leading-relaxed mb-3">Premium commercial real estate solutions tailored for modern businesses in Pune.</p>
@@ -25,18 +25,9 @@ export default function Footer({ minimal = false }) {
                     <div>
                         <h4 className="text-white font-semibold mb-4">Services</h4>
                         <ul className="space-y-2.5 text-sm">
-                            {['Managed Offices', 'Coworking Spaces', 'Commercial Leasing', 'Interior Design'].map(s => (
+                            {['Managed Offices', 'Fully Furnished Offices', 'Commercial Leasing', 'Interior Design'].map(s => (
                                 <li key={s}><a href="#" className="hover:text-primary transition-colors">{s}</a></li>
                             ))}
-                        </ul>
-                    </div>
-                    <div>
-                        <h4 className="text-white font-semibold mb-4">Company</h4>
-                        <ul className="space-y-2.5 text-sm">
-                            <li><a href="https://boxofficespace.in/about-us/" className="hover:text-primary transition-colors" target="_blank" rel="noreferrer">About Us</a></li>
-                            <li><a href="https://boxofficespace.in" className="hover:text-primary transition-colors" target="_blank" rel="noreferrer">Portfolio</a></li>
-                            <li><a href="https://boxofficespace.in" className="hover:text-primary transition-colors" target="_blank" rel="noreferrer">Blog</a></li>
-                            <li><Link to="/qualify" className="hover:text-primary transition-colors">Get Free Plan</Link></li>
                         </ul>
                     </div>
                     <div>

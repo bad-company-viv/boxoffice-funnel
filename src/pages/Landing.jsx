@@ -154,7 +154,7 @@ export default function Landing() {
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                         {[
                             { icon: 'desk', title: 'Managed Offices', desc: 'Private, fully serviced spaces crafted to eliminate friction and fuel deep work.' },
-                            { icon: 'workspaces', title: 'Coworking Spaces', desc: 'Vibrant, flexible environments where collaboration and culture actually thrive.' },
+                            { icon: 'apartment', title: 'Fully Furnished Offices', desc: 'Ready-to-move premium offices leased to match your team size and business goals.' },
                             { icon: 'real_estate_agent', title: 'Commercial Leasing', desc: 'Leases negotiated strategically so your finances stay focused on your business.' },
                             { icon: 'architecture', title: 'Interior Design', desc: 'Custom environments that reflect your brand and boost team pride — in just 45 days.' },
                         ].map(({ icon, title, desc }) => (

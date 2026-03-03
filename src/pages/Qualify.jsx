@@ -86,11 +86,11 @@ export default function Qualify() {
                                     {[
                                         { icon: 'bolt', title: 'Spaces With Purpose', sub: 'Offices designed to energize your team and spark true collaboration.' },
                                         { icon: 'trending_up', title: 'Built For Growth', sub: 'Scalable, high-performance environments that adapt as your business expands.' },
-                                        { icon: 'focus_mode', title: 'Zero Distractions', sub: 'We manage the entire build-out and facility, so you can focus on building your empire.' },
+                                        { icon: 'center_focus_strong', title: 'Zero Distractions', sub: 'We manage the entire build-out and facility, so you can focus on building your empire.' },
                                     ].map(({ icon, title, sub }) => (
                                         <div key={title} className="flex items-start gap-4 p-4 rounded-xl bg-[#1a2232] border border-[#243047]">
-                                            <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary flex-shrink-0">
-                                                <span className="material-symbols-outlined text-xl">{icon}</span>
+                                            <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary flex-shrink-0 overflow-hidden">
+                                                <span className="material-symbols-outlined text-xl leading-none">{icon}</span>
                                             </div>
                                             <div>
                                                 <h3 className="text-sm font-bold text-white mb-0.5">{title}</h3>
