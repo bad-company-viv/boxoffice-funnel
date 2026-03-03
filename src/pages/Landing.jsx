@@ -299,19 +299,21 @@ export default function Landing() {
             </section>
 
             {/* ═══════════ STATS ═══════════ */}
-            <section className="py-16 px-6 bg-[#1a2232] border-y border-[#243047]">
-                <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-                    {[
-                        { ref: stat1, label: 'Workstations Delivered' },
-                        { ref: stat2, label: 'Successful Interior Projects' },
-                        { ref: stat3, label: 'Years of Combined Experience' },
-                        { ref: stat4, label: 'Prime Pune Locations' },
-                    ].map(({ ref, label }) => (
-                        <div key={label}>
-                            <div ref={ref} className="text-4xl md:text-5xl font-black text-white">0</div>
-                            <div className="text-sm text-slate-400 uppercase tracking-wider mt-2">{label}</div>
-                        </div>
-                    ))}
+            <section className="px-6 py-16 bg-[#1a2232] border-y border-[#243047]">
+                <div className="max-w-[1500px] mx-auto bg-[#141e30] border border-[#243047] shadow-[0_4px_0_#243047]">
+                    <div className="grid grid-cols-1 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-[#243047]">
+                        {[
+                            { ref: stat1, label: 'Happy Clients Served' },
+                            { ref: stat2, label: 'Workstations Delivered' },
+                            { ref: stat3, label: 'Successful Interior Projects' },
+                            { ref: stat4, label: 'Years Experienced' },
+                        ].map(({ ref, label }) => (
+                            <div key={label} className="px-6 py-12 text-center">
+                                <div ref={ref} className="text-5xl md:text-6xl font-extrabold text-[#4faac7] leading-none">0</div>
+                                <div className="mt-3 text-base md:text-lg font-medium text-slate-100">{label}</div>
+                            </div>
+                        ))}
+                    </div>
                 </div>
             </section>
 
