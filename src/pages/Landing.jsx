@@ -299,19 +299,21 @@ export default function Landing() {
             </section>
 
             {/* ═══════════ STATS ═══════════ */}
-            <section className="py-16 px-6 bg-[#1a2232] border-y border-[#243047]">
-                <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-                    {[
-                        { ref: stat1, label: 'Workstations Delivered' },
-                        { ref: stat2, label: 'Successful Interior Projects' },
-                        { ref: stat3, label: 'Years of Combined Experience' },
-                        { ref: stat4, label: 'Prime Pune Locations' },
-                    ].map(({ ref, label }) => (
-                        <div key={label}>
-                            <div ref={ref} className="text-4xl md:text-5xl font-black text-white">0</div>
-                            <div className="text-sm text-slate-400 uppercase tracking-wider mt-2">{label}</div>
-                        </div>
-                    ))}
+            <section className="py-16 px-6 bg-[#111c34] border-y border-[#243047]">
+                <div className="max-w-[1800px] mx-auto border border-[#243047] bg-[#10203d]">
+                    <div className="grid grid-cols-1 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-[#243047] text-center">
+                        {[
+                            { ref: stat1, label: 'Happy Clients Served' },
+                            { ref: stat2, label: 'Workstations Delivered' },
+                            { ref: stat3, label: 'Successful Interior Projects' },
+                            { ref: stat4, label: 'Years Experienced' },
+                        ].map(({ ref, label }) => (
+                            <div key={label} className="py-14 px-6">
+                                <div ref={ref} className="text-5xl lg:text-6xl font-black text-[#4eb9de] leading-none">0</div>
+                                <div className="mt-6 text-xl lg:text-2xl font-semibold text-slate-100">{label}</div>
+                            </div>
+                        ))}
+                    </div>
                 </div>
             </section>
 
